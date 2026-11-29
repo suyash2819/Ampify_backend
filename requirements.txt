@@ -7,3 +7,6 @@ passlib[bcrypt]
 google-cloud-storage
 upstash-redis
 langchain-groq
+pytest
+httpx
+ruff
