@@ -166,8 +166,7 @@ def make_listening_summary(ctx: ToolContext):
     def get_listening_summary() -> dict:
         """The user's taste from recent plays: moods they usually finish (likes) and
         moods they skip (avoid). Use it to personalise a playlist."""
-        # adjust these imports to where the files live in your backend
-        from playlist_recommender import build_mood_affinity
+        from .playlist_recommender import build_mood_affinity
         from repositories.recommendations_repo import recommendations_repo
 
         data = recommendations_repo.get_recommendation_context(
