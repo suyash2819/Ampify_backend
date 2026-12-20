@@ -2,6 +2,12 @@
 
 Spotify Like App.
 
+What we use:
+
+1. Cockroach DB dor database
+2. GCP storage
+3. upstash for caching (ex - caching a song queue)
+4. groq cloud for free model
 
 <h2> functional requirements - Features </h2>
 
